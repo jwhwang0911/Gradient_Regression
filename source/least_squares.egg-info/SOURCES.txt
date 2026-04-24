@@ -1,0 +1,5 @@
+least_squares.egg-info/PKG-INFO
+least_squares.egg-info/SOURCES.txt
+least_squares.egg-info/dependency_links.txt
+least_squares.egg-info/requires.txt
+least_squares.egg-info/top_level.txt
